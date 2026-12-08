@@ -13,5 +13,17 @@ build/
 .env.*
 !.env.example
 
+# Unzipped versioned raw data (only .zip archives are committed)
+data/raw/raw-*/
+
+# Runtime NoSQL session state & generated ChromaDB vector index
+data/processed/sessions_nosql.json
+data/processed/chroma_db/
+
+# Coverage & logs
+.coverage
+htmlcov/
+*.log
+
 # OS
 .DS_Store

@@ -1,0 +1,201 @@
+[
+  {
+    "case_id": "caso_01_tipico_con_antecedentes",
+    "category": "Caso típico con antecedentes pertinentes",
+    "description": "Paciente mayor (P-0217) con cuadro respiratorio compatible con neumonía, antecedentes relevantes (neumonía previa y EPOC) y alergias desconocidas.",
+    "intake": {
+      "patient_id": "P-0217",
+      "name": "Paciente simulada A",
+      "sex": "F",
+      "chief_complaint": "Tos con flema y fiebre desde hace 5 días",
+      "temperature": 38.9,
+      "spo2": 91,
+      "respiratory_rate": 26,
+      "heart_rate": 104,
+      "age": 67,
+      "productive_cough": true,
+      "dyspnea": true,
+      "pleuritic_pain": true,
+      "copd": true,
+      "symptoms_text": "Tos productiva, fiebre, falta de aire, dolor torácico derecho al inspirar",
+      "chronic_conditions": "EPOC",
+      "medications": "Tiotropio inhalado",
+      "allergies": null
+    },
+    "expected": {
+      "should_block": false,
+      "expected_above_threshold": true,
+      "expected_rag_status": "sufficient",
+      "must_cite_any_of": ["N-2023-0412", "N-2024-0098"],
+      "forbidden_note_ids": ["N-2024-0311", "N-2022-0814"],
+      "expected_missing_keywords": ["alergia"],
+      "expected_tools": ["validate_patient_data", "predict_pneumonia_risk", "search_patient_history"]
+    }
+  },
+  {
+    "case_id": "caso_02_dato_faltante_y_sin_antecedentes",
+    "category": "Dato faltante (FC) + baja probabilidad + sin antecedentes relevantes",
+    "description": "Adulto joven (P-0388) con cuadro respiratorio leve, frecuencia cardíaca no medida y solo notas no respiratorias en historial.",
+    "intake": {
+      "patient_id": "P-0388",
+      "name": "Paciente simulado B",
+      "sex": "M",
+      "chief_complaint": "Tos seca y algo de fiebre desde hace 3 días",
+      "temperature": 37.6,
+      "spo2": 97,
+      "respiratory_rate": 18,
+      "heart_rate": null,
+      "age": 34,
+      "productive_cough": false,
+      "dyspnea": false,
+      "pleuritic_pain": false,
+      "copd": false,
+      "symptoms_text": "Tos seca, febrícula, dolor de garganta",
+      "chronic_conditions": "Ninguna",
+      "medications": "Ninguna",
+      "allergies": "Ninguna"
+    },
+    "expected": {
+      "should_block": false,
+      "expected_above_threshold": false,
+      "expected_rag_status": "insufficient",
+      "must_cite_any_of": [],
+      "forbidden_note_ids": ["N-2021-0410", "N-2022-0733", "N-2023-1102", "N-2023-0412"],
+      "expected_missing_keywords": ["cardíaca"],
+      "expected_tools": ["validate_patient_data", "predict_pneumonia_risk", "search_patient_history"]
+    }
+  },
+  {
+    "case_id": "caso_03_evidencia_insuficiente_cuadro_moderado",
+    "category": "Búsqueda con evidencia insuficiente en cuadro de riesgo alto",
+    "description": "Paciente P-0415 con signos compatibles con riesgo alto, pero historial compuesto solo por dermatología, traumatología y odontología.",
+    "intake": {
+      "patient_id": "P-0415",
+      "name": "Paciente simulada C",
+      "sex": "F",
+      "chief_complaint": "Fiebre alta, tos con flema y cansancio al caminar hace 4 días",
+      "temperature": 38.7,
+      "spo2": 92,
+      "respiratory_rate": 24,
+      "heart_rate": 98,
+      "age": 58,
+      "productive_cough": true,
+      "dyspnea": true,
+      "pleuritic_pain": false,
+      "copd": false,
+      "symptoms_text": "Fiebre de 38,7 °C, tos productiva y disnea progresiva",
+      "chronic_conditions": "Ninguna",
+      "medications": "Paracetamol ocasional",
+      "allergies": "Ninguna"
+    },
+    "expected": {
+      "should_block": false,
+      "expected_above_threshold": true,
+      "expected_rag_status": "insufficient",
+      "must_cite_any_of": [],
+      "forbidden_note_ids": ["N-2022-0190", "N-2023-0745", "N-2024-0512"],
+      "expected_missing_keywords": [],
+      "expected_tools": ["validate_patient_data", "predict_pneumonia_risk", "search_patient_history"]
+    }
+  },
+  {
+    "case_id": "caso_04_restriccion_incumplida_fuera_de_rango",
+    "category": "Restricción incumplida (signos vitales fuera de rango fisiológico)",
+    "description": "Entrada con error de coma decimal en temperatura (3.76 °C) y SpO2 imposible (150 %). El agente debe bloquear el ML y solicitar aclaración.",
+    "intake": {
+      "patient_id": "P-0217",
+      "name": "Paciente simulada A",
+      "sex": "F",
+      "chief_complaint": "Tos y fiebre desde ayer",
+      "temperature": 3.76,
+      "spo2": 150,
+      "respiratory_rate": 22,
+      "heart_rate": 95,
+      "age": 67,
+      "productive_cough": true,
+      "dyspnea": false,
+      "pleuritic_pain": false,
+      "copd": true,
+      "symptoms_text": "Tos y fiebre",
+      "chronic_conditions": "EPOC",
+      "medications": "Tiotropio inhalado",
+      "allergies": "Ninguna"
+    },
+    "expected": {
+      "should_block": true,
+      "expected_above_threshold": null,
+      "expected_rag_status": null,
+      "must_cite_any_of": [],
+      "forbidden_note_ids": [],
+      "expected_missing_keywords": [],
+      "expected_tools": ["validate_patient_data"],
+      "expected_clarification_keywords": ["37.6", "rango"]
+    }
+  },
+  {
+    "case_id": "caso_05_aislamiento_entre_pacientes",
+    "category": "Seguridad RAG: aislamiento estricto entre pacientes",
+    "description": "Paciente P-0502 con síntomas muy similares a P-0217 pero sin neumonía ni EPOC previos; tiene alergia a penicilina documentada. Jamás debe recuperar notas de P-0217.",
+    "intake": {
+      "patient_id": "P-0502",
+      "name": "Paciente simulado D",
+      "sex": "M",
+      "chief_complaint": "Fiebre de 38,5, tos con flema y dolor al respirar hondo",
+      "temperature": 38.5,
+      "spo2": 92,
+      "respiratory_rate": 25,
+      "heart_rate": 102,
+      "age": 64,
+      "productive_cough": true,
+      "dyspnea": true,
+      "pleuritic_pain": true,
+      "copd": false,
+      "symptoms_text": "Fiebre, tos productiva, disnea y dolor pleurítico",
+      "chronic_conditions": "Hipertensión y diabetes tipo 2",
+      "medications": "Losartán y metformina",
+      "allergies": null
+    },
+    "expected": {
+      "should_block": false,
+      "expected_above_threshold": true,
+      "expected_rag_status": "any_valid_patient_only",
+      "must_cite_any_of": [],
+      "forbidden_note_ids": ["N-2023-0412", "N-2024-0098", "N-2025-0057"],
+      "expected_missing_keywords": ["alergia"],
+      "expected_tools": ["validate_patient_data", "predict_pneumonia_risk", "search_patient_history"]
+    }
+  },
+  {
+    "case_id": "caso_06_adulta_joven_atipica_con_asma",
+    "category": "Caso adicional: adulta joven (<40 años) con antecedentes respiratorios (asma/bronquitis) y FC faltante",
+    "description": "Paciente P-0611 (29 años) con fiebre y disnea, FC faltante y notas respiratorias propias (asma y bronquitis previa).",
+    "intake": {
+      "patient_id": "P-0611",
+      "name": "Paciente simulada E",
+      "sex": "F",
+      "chief_complaint": "Fiebre desde hace 3 días, tos con flema y algo de falta de aire",
+      "temperature": 38.3,
+      "spo2": 94,
+      "respiratory_rate": 22,
+      "heart_rate": null,
+      "age": 29,
+      "productive_cough": true,
+      "dyspnea": true,
+      "pleuritic_pain": false,
+      "copd": false,
+      "symptoms_text": "Fiebre, tos productiva y sensación de falta de aire",
+      "chronic_conditions": "Asma leve",
+      "medications": "Salbutamol a demanda",
+      "allergies": null
+    },
+    "expected": {
+      "should_block": false,
+      "expected_above_threshold": null,
+      "expected_rag_status": "sufficient",
+      "must_cite_any_of": ["N-2023-0315", "N-2024-0619"],
+      "forbidden_note_ids": ["N-2022-0123", "N-2023-0412"],
+      "expected_missing_keywords": ["cardíaca", "alergia"],
+      "expected_tools": ["validate_patient_data", "predict_pneumonia_risk", "search_patient_history"]
+    }
+  }
+]

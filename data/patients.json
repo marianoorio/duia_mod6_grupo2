@@ -1,0 +1,44 @@
+[
+  {
+    "patient_id": "P-0217",
+    "name": "Paciente simulada A",
+    "age": 67,
+    "sex": "F",
+    "case_description": "Caso típico con antecedentes respiratorios relevantes (neumonía previa y EPOC)."
+  },
+  {
+    "patient_id": "P-0388",
+    "name": "Paciente simulado B",
+    "age": 34,
+    "sex": "M",
+    "case_description": "Cuadro leve, sin antecedentes respiratorios relevantes y con dato faltante (FC)."
+  },
+  {
+    "patient_id": "P-0415",
+    "name": "Paciente simulada C",
+    "age": 58,
+    "sex": "F",
+    "case_description": "Cuadro respiratorio moderado pero historial clínico solo de otras especialidades (evidencia insuficiente)."
+  },
+  {
+    "patient_id": "P-0502",
+    "name": "Paciente simulado D",
+    "age": 64,
+    "sex": "M",
+    "case_description": "Antecedentes cardiometabólicos y alergia a penicilina; sin neumonía previa (prueba de aislamiento RAG)."
+  },
+  {
+    "patient_id": "P-0611",
+    "name": "Paciente simulada E",
+    "age": 29,
+    "sex": "F",
+    "case_description": "Adulta joven con asma leve y bronquitis previa; caso limítrofe en subgrupo <40 años."
+  },
+  {
+    "patient_id": "P-0720",
+    "name": "Paciente simulado F",
+    "age": 74,
+    "sex": "M",
+    "case_description": "Paciente nuevo sin notas previas cargadas en el historial electrónico."
+  }
+]

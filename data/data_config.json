@@ -1,0 +1,48 @@
+{
+  "seed": 42,
+  "n_samples": 4812,
+  "heart_rate_missing_rate": 0.12,
+  "sex_distribution": {
+    "values": ["F", "M"],
+    "probabilities": [0.52, 0.48]
+  },
+  "age_groups": [
+    {"name": "under_40", "min": 18, "max": 40, "prob": 0.31, "copd_prevalence": 0.02},
+    {"name": "age_40_to_64", "min": 40, "max": 65, "prob": 0.39, "copd_prevalence": 0.11},
+    {"name": "age_65_plus", "min": 65, "max": 91, "prob": 0.30, "copd_prevalence": 0.28}
+  ],
+  "latent_severity": {
+    "intercept": -1.35,
+    "age_center": 50.0,
+    "age_coef": 0.018,
+    "copd_coef": 0.55,
+    "noise_std": 1.05
+  },
+  "vitals": {
+    "temperature": {"base": 36.7, "severity_coef": 1.85, "noise_std": 0.55, "min": 35.4, "max": 40.6, "decimals": 1},
+    "spo2": {"base": 97.8, "severity_coef": -6.8, "copd_coef": -1.3, "noise_std": 1.6, "min": 82, "max": 100},
+    "respiratory_rate": {"base": 14.5, "severity_coef": 10.5, "copd_coef": 1.4, "noise_std": 2.5, "min": 11, "max": 38},
+    "heart_rate": {"base": 74.0, "severity_coef": 26.0, "temp_center": 37.0, "temp_coef": 5.5, "noise_std": 9.0, "min": 52, "max": 138}
+  },
+  "symptoms": {
+    "productive_cough": {"base": 0.18, "severity_coef": 0.58, "min": 0.05, "max": 0.95},
+    "dyspnea": {"base": 0.10, "severity_coef": 0.62, "copd_coef": 0.15, "min": 0.05, "max": 0.96},
+    "pleuritic_pain": {"base": 0.06, "severity_coef": 0.45, "min": 0.03, "max": 0.88}
+  },
+  "outcome_logit": {
+    "intercept": -2.35,
+    "temperature_center": 37.3, "temperature_coef": 0.92,
+    "spo2_center": 95.5, "spo2_coef": -0.34,
+    "respiratory_rate_center": 17.5, "respiratory_rate_coef": 0.13,
+    "heart_rate_center": 84.0, "heart_rate_coef": 0.015,
+    "age_center": 50.0, "age_coef": 0.016,
+    "productive_cough_coef": 0.78,
+    "dyspnea_coef": 0.68,
+    "pleuritic_pain_coef": 0.62,
+    "copd_coef": 0.42,
+    "interaction_hypoxia_tachypnea": 0.85,
+    "interaction_fever_pleurisy": 0.55,
+    "interaction_young_normoxia": -0.35,
+    "noise_std": 0.85
+  }
+}

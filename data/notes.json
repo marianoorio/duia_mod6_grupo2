@@ -1,0 +1,135 @@
+[
+  {
+    "note_id": "N-2023-0412",
+    "patient_id": "P-0217",
+    "date": "14/06/2023",
+    "note_type": "Epicrisis de internación",
+    "text": "Neumonía adquirida en la comunidad en lóbulo inferior derecho confirmada por radiografía de tórax. Puntaje CURB-65: 2. Recibió amoxicilina-clavulánico durante 7 días con buena evolución clínica y alta ambulatoria."
+  },
+  {
+    "note_id": "N-2024-0098",
+    "patient_id": "P-0217",
+    "date": "03/02/2024",
+    "note_type": "Control de neumonología",
+    "text": "EPOC estadio GOLD 2, espirometría con VEF1 58 % del teórico. Continúa con tiotropio inhalado diario. Se indica vacunación antineumocócica (PCV20), pendiente de aplicación y registro."
+  },
+  {
+    "note_id": "N-2025-0057",
+    "patient_id": "P-0217",
+    "date": "11/04/2025",
+    "note_type": "Guardia",
+    "text": "Consulta por cuadro febril autolimitado y catarro de vías aéreas superiores de 48 horas. Radiografía de tórax solicitada sin consolidaciones agudas ni derrame pleural."
+  },
+  {
+    "note_id": "N-2021-0150",
+    "patient_id": "P-0217",
+    "date": "02/11/2021",
+    "note_type": "Control clínico anual",
+    "text": "Examen físico general sin particularidades. Presión arterial 126/78 mmHg. Hemograma y perfil lipídico de rutina dentro de valores de referencia."
+  },
+  {
+    "note_id": "N-2024-0311",
+    "patient_id": "P-0217",
+    "date": "20/09/2024",
+    "note_type": "Oftalmología",
+    "text": "Control oftalmológico programado. Presbicia estable sin hallazgos patológicos en fondo de ojo. Se renueva prescripción de lentes para visión cercana."
+  },
+  {
+    "note_id": "N-2022-0814",
+    "patient_id": "P-0217",
+    "date": "19/05/2022",
+    "note_type": "Traumatología",
+    "text": "Lumbalgia mecánica sin irradiación tras levantar peso. Se indican 10 sesiones de kinesiología y analgesia reglada por 5 días."
+  },
+  {
+    "note_id": "N-2021-0410",
+    "patient_id": "P-0388",
+    "date": "30/05/2021",
+    "note_type": "Vacunatorio",
+    "text": "Aplicación de campaña de vacuna antigripal anual en deltoides izquierdo. Sin reacciones locales ni efectos adversos inmediatos."
+  },
+  {
+    "note_id": "N-2022-0733",
+    "patient_id": "P-0388",
+    "date": "15/08/2022",
+    "note_type": "Traumatología",
+    "text": "Esguince de tobillo izquierdo grado I durante actividad deportiva. Radiografía de tobillo sin fractura. Indicación de reposo relativo, hielo local y vendaje."
+  },
+  {
+    "note_id": "N-2023-1102",
+    "patient_id": "P-0388",
+    "date": "08/03/2023",
+    "note_type": "Odontología",
+    "text": "Control odontológico semestral y profilaxis con ultrasonido. Piezas dentarias sin caries activas ni patología periodontal."
+  },
+  {
+    "note_id": "N-2022-0190",
+    "patient_id": "P-0415",
+    "date": "12/04/2022",
+    "note_type": "Dermatología",
+    "text": "Evaluación dermatoscópica de nevos melanocíticos benignos en dorso. Sin lesiones sospechosas; se refuerzan pautas de fotoprotección."
+  },
+  {
+    "note_id": "N-2023-0745",
+    "patient_id": "P-0415",
+    "date": "22/09/2023",
+    "note_type": "Traumatología",
+    "text": "Tendinopatía del supraespinoso derecho confirmada por ecografía de hombro. Derivada a rehabilitación kinésica ambulatoria."
+  },
+  {
+    "note_id": "N-2024-0512",
+    "patient_id": "P-0415",
+    "date": "05/11/2024",
+    "note_type": "Odontología",
+    "text": "Restauración con resina compuesta en primer molar inferior izquierdo. Procedimiento bien tolerado sin complicaciones."
+  },
+  {
+    "note_id": "N-2023-0901",
+    "patient_id": "P-0502",
+    "date": "18/07/2023",
+    "note_type": "Cardiología",
+    "text": "Hipertensión arterial esencial controlada con losartán 50 mg/día. Electrocardiograma en ritmo sinusal sin alteraciones agudas."
+  },
+  {
+    "note_id": "N-2024-0220",
+    "patient_id": "P-0502",
+    "date": "10/03/2024",
+    "note_type": "Endocrinología",
+    "text": "Diabetes mellitus tipo 2 en tratamiento con metformina 850 mg cada 12 horas. Última hemoglobina glicosilada (HbA1c) 6,8 %, buena adherencia."
+  },
+  {
+    "note_id": "N-2025-0110",
+    "patient_id": "P-0502",
+    "date": "14/01/2025",
+    "note_type": "Alergología",
+    "text": "Alergia medicamentosa documentada a penicilina y amoxicilina (rash urticariforme). Evitar antibióticos betalactámicos en futuras infecciones respiratorias o generales."
+  },
+  {
+    "note_id": "N-2022-0604",
+    "patient_id": "P-0502",
+    "date": "09/10/2022",
+    "note_type": "Oftalmología",
+    "text": "Fondo de ojo de control anual por diabetes. Retina aplicada, sin signos de retinopatía diabética."
+  },
+  {
+    "note_id": "N-2023-0315",
+    "patient_id": "P-0611",
+    "date": "25/05/2023",
+    "note_type": "Neumonología",
+    "text": "Asma bronquial leve intermitente con buen control. Utiliza salbutamol inhalado de rescate ante disnea o sibilancias. Espirometría basal dentro de valores normales."
+  },
+  {
+    "note_id": "N-2024-0619",
+    "patient_id": "P-0611",
+    "date": "02/08/2024",
+    "note_type": "Guardia",
+    "text": "Episodio de bronquitis aguda viral con tos seca persistente de 10 días y fiebre leve. Saturación 96 % aire ambiente; radiografía de tórax sin consolidaciones de neumonía."
+  },
+  {
+    "note_id": "N-2022-0123",
+    "patient_id": "P-0611",
+    "date": "17/02/2022",
+    "note_type": "Ginecología",
+    "text": "Control ginecológico anual de rutina sin hallazgos patológicos."
+  }
+]
