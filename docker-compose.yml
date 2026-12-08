@@ -15,4 +15,8 @@ services:
       - ./data:/app/data
       - ./models:/app/models
       - ./eval/results:/app/eval/results
+      - hf_cache:/root/.cache/huggingface
     restart: unless-stopped
+
+volumes:
+  hf_cache:

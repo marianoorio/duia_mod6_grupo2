@@ -117,6 +117,7 @@ mod6-tpe-grupo2/
 ├── pyproject.toml / uv.lock  # Dependencias fijadas (Python 3.12)
 ├── .env.example              # Plantilla de variables de entorno (GROQ_API_KEY, GEMINI_API_KEY)
 ├── Solucion.md               # Diseño de arquitectura y flujo agéntico
+├── demo_ui_*.mov             # Videos de demostración de la interfaz Streamlit
 ├── app/                      # Interfaz web Streamlit modular (ver app/README.md)
 ├── data/                     # Config declarativa, fuentes curadas y raw/*.zip (ver data/README.md)
 ├── eval/                     # Benchmark de 6 casos y resultados versionados (ver eval/README.md)
@@ -124,3 +125,9 @@ mod6-tpe-grupo2/
 ├── src/preconsulta/          # Paquete Python en inglés (ver src/preconsulta/README.md)
 └── tests/                    # Suite automatizada pytest (ver tests/README.md)
 ```
+
+## Videos de demostración
+
+- **[demo_ui_chat_valid.mov](demo_ui_chat_valid.mov)** — Flujo completo en modo **Chat conversacional** (Groq) con datos válidos, ejecución del grafo LangGraph (`E → V → M → R → G → C → P`), revisión del profesional médico (HITL) e inspector de explicabilidad/desempeño.
+- **[demo_ui_form_invalid_input.mov](demo_ui_form_invalid_input.mov)** — Flujo en **Formulario guiado** con signos vitales fuera de rango (`guardrail` determinístico que bloquea ML y RAG y solicita corrección).
+- **[demo_ui_simulation.mov](demo_ui_simulation.mov)** — Vista **Simulación** (*What-If* clínico con `symptom_score` y comparación de **umbral fijo vs. dinámico** con brechas de equidad *Equalized Odds*).

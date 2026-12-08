@@ -9,6 +9,7 @@ __pycache__/
 .env.*
 !.env.example
 .DS_Store
+*.mov
 data/raw/raw-*/
 !data/raw/raw-*.zip
 data/processed/sessions_nosql.json

@@ -20,12 +20,11 @@ WORKDIR /app
 COPY pyproject.toml README.md ./
 COPY src/ ./src/
 
-RUN uv pip install --system --no-cache -e . pytest
+# Install CPU-only PyTorch first to avoid ~3GB of unused NVIDIA CUDA libraries
+RUN uv pip install --system --no-cache --index-url https://download.pytorch.org/whl/cpu torch && \
+    uv pip install --system --no-cache -e . pytest
 
 COPY . .
-
-# Pre-unzip versioned raw data and pre-build ChromaDB vector index + embedding cache
-RUN python data/generate_data.py unzip && python -m preconsulta.rag_service
 
 EXPOSE 8501
 
